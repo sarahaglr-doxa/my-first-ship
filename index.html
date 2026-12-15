@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarah Aguilar | Learning Hub Prototype</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f4f9;
+    color: #1b2433;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 20px; }
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 18px rgba(20, 40, 80, 0.08);
+    margin-bottom: 28px;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #2b6be0;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  h1 { margin: 0 0 6px; font-size: 32px; }
+  .role { color: #4a5568; font-size: 18px; margin: 0 0 16px; }
+  .contact {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+    font-weight: bold;
+  }
+  h2 { margin: 0 0 6px; font-size: 22px; }
+  .doors { display: flex; flex-wrap: wrap; gap: 20px; }
+  .door {
+    flex: 1 1 280px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 18px rgba(20, 40, 80, 0.08);
+    border-top: 6px solid #2b6be0;
+  }
+  .door.client { border-top-color: #14a37f; }
+  .door h3 { margin: 0 0 4px; font-size: 20px; }
+  .door p.sub { margin: 0 0 14px; color: #4a5568; font-size: 15px; }
+  .door ul { margin: 0; padding-left: 20px; }
+  .door li { margin-bottom: 8px; }
+  .note {
+    text-align: center;
+    color: #6b7686;
+    font-size: 14px;
+    margin-top: 24px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="card">
+    <div class="tag">Practice prototype</div>
+    <h1>Sarah Aguilar</h1>
+    <p class="role">Global L&amp;D Manager at DOXA</p>
+    <p>I lead a team of learning and development specialists in the Philippines and Colombia. We design training, run our learning platform, and build AI tools that help people find the right learning faster.</p>
+    <p><strong>Who I help:</strong> DOXA colleagues and our clients, so each group gets learning that fits them.</p>
+    <p class="contact">Curious about this idea or want to try it with me? Get in touch and let's talk.</p>
+  </div>
+
+  <h2>The Learning Hub: two doors</h2>
+  <p style="margin-bottom:18px;color:#4a5568;">One front page, two separate views. Pick the door that fits you.</p>
+
+  <div class="doors">
+    <div class="door">
+      <h3>Door 1: DOXA Employees</h3>
+      <p class="sub">Sample view for people on the team</p>
+      <ul>
+        <li>Welcome to the Team: Your First Week (sample)</li>
+        <li>Working Smarter with AI Tools (sample)</li>
+        <li>Giving and Receiving Feedback (sample)</li>
+      </ul>
+    </div>
+
+    <div class="door client">
+      <h3>Door 2: Clients</h3>
+      <p class="sub">Sample view for client partners</p>
+      <ul>
+        <li>Getting Started on the Platform (sample)</li>
+        <li>Reading Your Learning Reports (sample)</li>
+        <li>Tips for Supporting Your Learners (sample)</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="note">All courses shown are made-up samples. No real DOXA or client information appears on this page.</p>
+
+</div>
+</body>
+</html>
